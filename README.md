@@ -139,4 +139,4 @@ La compatibilidad manager ≥ agente está garantizada por Wazuh; no instales un
 
 ## Licencia
 
-MIT — Quantum Security SL
+MIT — José Israel Nadal Vidal
